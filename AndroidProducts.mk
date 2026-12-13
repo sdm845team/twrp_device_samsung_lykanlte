@@ -14,8 +14,8 @@
 # limitations under the License.
 #
 
-PRODUCT_MAKEFILES := $(LOCAL_DIR)/omni_beryllium.mk
+PRODUCT_MAKEFILES := $(LOCAL_DIR)/twrp_lykanlte.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_beryllium-userdebug \
-    omni_beryllium-eng
+    twrp_lykanlte-userdebug \
+    twrp_lykanlte-eng
